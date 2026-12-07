@@ -18,6 +18,11 @@
   background-color: var(--background);
 }
 
+.page a:focus-visible {
+  outline: 3px solid var(--text-primary);
+  outline-offset: 3px;
+}
+
 .main {
   display: flex;
   flex: 1;
@@ -80,7 +85,7 @@
   padding: 0 16px;
   border-radius: 128px;
   border: 1px solid transparent;
-  transition: 0.2s;
+  transition: background-color 0.2s, border-color 0.2s, color 0.2s;
   cursor: pointer;
   width: fit-content;
   font-weight: 500;
